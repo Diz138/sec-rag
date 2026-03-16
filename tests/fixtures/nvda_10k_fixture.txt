@@ -1,0 +1,243 @@
+Company: NVIDIA Corporation
+Ticker: NVDA
+Filing Type: 10-K (Annual Report)
+Filing Date: 2024-02-21
+Report Period: 2024-01-28
+Quarter: 2024Q4
+CIK: 0001045810
+Source: SEC EDGAR
+URL: https://www.sec.gov/Archives/edgar/data/1045810/test/nvda-20240128.htm
+============================================================
+nvda-20240128false2024FY0001045810xbrli:sharesiso4217:USDxbrli:sharesxbrli:purehttp://fasb.org/us-gaap/2024#MarketableSecuritiesCurrenthttp://fasb.org/us-gaap/2024#MarketableSecuritiesNoncurrenthttp://fasb.org/us-gaap/2024#LongTermDebtCurrenthttp://fasb.org/us-gaap/2024#LongTermDebtNoncurrent0001045810us-gaap:CommonStockMember2023-01-302024-01-280001045810nvda:DataCenterMember2023-01-302024-01-2800010458102024-01-28UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+
+FORM 10-K
+
+(Mark One)
+[X] ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+For the fiscal year ended January 28, 2024
+
+Commission File Number: 0-23985
+
+NVIDIA CORPORATION
+(Exact name of Registrant as specified in its charter)
+
+Delaware                                                  94-3177549
+(State or other jurisdiction of incorporation or organization)    (I.R.S. Employer Identification No.)
+
+2788 San Tomas Expressway, Santa Clara, California 95051
+(Address of principal executive offices, including zip code)
+
+(408) 486-2000
+(Registrant's telephone number, including area code)
+
+Securities registered pursuant to Section 12(b) of the Act:
+Common Stock, $0.001 par value per share -- NVDA -- The Nasdaq Stock Market LLC
+
+Indicate by check mark whether the Registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes [X]  No [ ]
+
+PART I
+
+Item 1. Business
+
+Overview
+
+NVIDIA pioneered accelerated computing to help solve the most challenging computational problems. Since 1993, the Company has focused on developing innovations in graphics processing units (GPUs), system-on-a-chip units, and now data center computing platforms and software.
+
+The Company operates in two reportable segments: Graphics and Compute & Networking. The Graphics segment includes GeForce GPUs for gaming and PCs, the GeForce NOW game streaming service, Quadro/NVIDIA RTX GPUs for enterprises, virtual GPU software, automotive platforms for self-driving vehicles, and Omniverse Enterprise software for building and operating 3D internet applications.
+
+The Compute & Networking segment includes Data Center platforms and systems for AI, high-performance computing, and accelerated computing; NVIDIA Mellanox networking and interconnect solutions; automotive AI Cockpit, autonomous driving development agreements, and autonomous vehicle solutions; and cryptocurrency mining processors.
+
+Data Center Business
+
+NVIDIA's Data Center business grew dramatically in fiscal 2024, driven by the explosive demand for generative AI infrastructure. Revenue from the Data Center segment reached $47.5 billion in fiscal 2024, compared with $15.0 billion in fiscal 2023. The primary driver of growth was demand for the H100 GPU, deployed in data center configurations by hyperscale and cloud service providers, as well as enterprises building AI infrastructure.
+
+The NVIDIA H100 GPU, based on the Hopper architecture, is designed for AI inference and training. The H100 incorporates the fourth-generation Tensor Core, Transformer Engine, and NVLink interconnect technology. The Company also introduced the NVIDIA GH200 Grace Hopper Superchip, combining an NVIDIA Hopper GPU with an NVIDIA Grace CPU on a single package using the NVLink-C2C chip-to-chip interconnect.
+
+Gaming Business
+
+NVIDIA's Gaming business includes GeForce RTX 40-series GPUs based on the Ada Lovelace architecture. The GeForce RTX 4090, 4080, 4070, 4060, and lower-end variants serve a wide range of gamer requirements. The NVIDIA DLSS 3 technology enables AI-based frame generation to multiply performance.
+
+Automotive
+
+NVIDIA's automotive platform includes the NVIDIA DRIVE Orin system-on-a-chip, which serves as the central computer for autonomous vehicles and advanced driver-assistance systems. The Company has agreements with automotive manufacturers, Tier-1 suppliers, and robotaxi companies for the development of autonomous driving.
+
+Item 1A. Risk Factors
+
+The Company faces substantial risks including but not limited to those described below.
+
+Demand and Concentration Risk
+
+The Company's revenue growth is highly dependent on the continued build-out of AI infrastructure. A substantial portion of the Company's Data Center revenue is concentrated among a small number of large cloud service providers and hyperscale companies. If demand from these customers were to decline or shift, the Company's results of operations could be materially and adversely affected.
+
+Technology and Competition Risks
+
+The market for GPUs and accelerated computing is highly competitive. The Company's primary competitors in data center accelerated computing include AMD, Intel, Google TPUs, and custom silicon developed by the hyperscale companies. If competitors develop products with comparable performance-per-dollar, the Company's market share could be adversely affected.
+
+Export Control Risks
+
+The United States government has imposed export controls on advanced semiconductor products, including NVIDIA's A100, H100, and certain other data center GPUs, restricting their sale to customers in China and other countries. The Company has developed alternative products for restricted markets, but these restrictions have reduced and may continue to reduce the Company's revenue in those markets.
+
+Supply Chain Risks
+
+The Company relies exclusively on TSMC to manufacture its GPU chips. Any disruption to TSMC's operations, capacity limitations, or geopolitical events affecting Taiwan could materially affect the Company's ability to produce and deliver products.
+
+Legal and Regulatory Risks
+
+The Company is subject to legal proceedings and claims that arise in the ordinary course of business, including patent infringement claims, antitrust investigations, and securities class actions. In addition, the Company's acquisition transactions have been subject to regulatory review in multiple jurisdictions.
+
+Item 2. Properties
+
+The Company's headquarters are located in Santa Clara, California. The Company owns approximately 3.3 million square feet of building space worldwide and leases additional facilities for offices, research, and data centers.
+
+Item 3. Legal Proceedings
+
+The Company is subject to various legal proceedings and claims that have arisen in the ordinary course of business. While the outcome of these proceedings cannot be predicted with certainty, the Company does not believe that any of them will have a material adverse effect.
+
+PART II
+
+Item 5. Market for Registrant's Common Equity
+
+The Company's common stock is listed on the Nasdaq Global Select Market under the symbol NVDA. As of February 16, 2024, there were 1,523 holders of record of the Company's common stock.
+
+Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations
+
+Overview
+
+Fiscal year 2024 was a transformational year for NVIDIA. Total revenue was $60.9 billion, an increase of 122% from fiscal 2023. The Company achieved record revenue across the Data Center segment, driven by accelerating demand for generative AI infrastructure. Net income for fiscal 2024 was $29.8 billion, compared with $4.4 billion in fiscal 2023.
+
+Net Revenue
+
+Data Center revenue was $47.5 billion for fiscal year 2024, compared with $15.0 billion for fiscal 2023, reflecting 217% growth driven by demand for the H100 GPU and AI infrastructure.
+
+Gaming revenue was $10.4 billion for fiscal 2024, compared with $9.1 billion in fiscal 2023, reflecting a recovery in PC gaming demand and the continued ramp of the GeForce RTX 40-series.
+
+Professional Visualization revenue was $1.6 billion, compared with $1.5 billion in fiscal 2023.
+
+Automotive revenue was $1.1 billion, compared with $903 million in fiscal 2023, driven by growth in automotive partnerships and the ramp of NVIDIA DRIVE solutions.
+
+OEM and Other revenue was $247 million, compared with $455 million in fiscal 2023.
+
+Gross Margin
+
+Gross margin expanded significantly in fiscal 2024 to 72.7%, compared with 56.9% in fiscal 2023. The improvement was primarily driven by higher revenue from Data Center products, which carry a higher margin than gaming products.
+
+Operating Expenses
+
+Research and development expense was $8.7 billion in fiscal 2024, compared with $7.3 billion in fiscal 2023. The Company continues to invest heavily in next-generation GPU architectures including the Blackwell platform.
+
+Liquidity and Capital Resources
+
+The Company ended fiscal 2024 with $25.9 billion in cash, cash equivalents, and marketable securities. Operating cash flow was $28.1 billion. The Company paid approximately $392 million in cash dividends and repurchased $9.5 billion of its common stock.
+
+Item 8. Financial Statements
+
+CONSOLIDATED STATEMENTS OF INCOME
+(In millions, except per share data)
+
+                                       Year Ended           Year Ended           Year Ended
+                                    Jan 28, 2024         Jan 29, 2023         Jan 30, 2022
+Revenue                            $     60,922         $     26,974         $     26,914
+Cost of revenue                          16,621               11,618               9,439
+Gross profit                             44,301               15,356               17,475
+Operating expenses:
+  Research and development                8,675                7,339                5,268
+  Sales, general and admin                2,654                2,440                2,166
+Total operating expenses                 11,329                9,779                7,434
+Income from operations                   32,972                5,577               10,041
+Interest income                           1,417                  267                  29
+Interest expense                           (257)                (262)               (236)
+Other, net                                  237                  (48)                 68
+Income before income taxes               34,369                5,534                9,902
+Income tax expense                        4,567                  (58)               189
+Net income                         $     29,802         $      4,368         $      9,752
+
+Earnings per share:
+  Basic                            $      12.05         $       1.76         $       3.91
+  Diluted                          $      11.93         $       1.74         $       3.85
+
+CONSOLIDATED BALANCE SHEETS
+(In millions)
+
+                                               Jan 28, 2024   Jan 29, 2023
+ASSETS
+Current assets:
+  Cash and cash equivalents                  $       7,280  $       3,389
+  Marketable securities                             18,704         9,907
+  Accounts receivable, net                           9,999         3,827
+  Inventories                                        5,282         5,159
+  Prepaid expenses and other current assets          3,080         791
+Total current assets                                44,345        23,073
+
+Non-current assets:
+  Property and equipment, net                        3,914         3,807
+  Operating lease assets                             1,346         1,038
+  Goodwill                                           4,430         4,430
+  Intangible assets, net                             1,112         1,676
+  Deferred income tax assets                         7,798         3,396
+  Other assets                                       4,501         3,820
+Total non-current assets                            23,101        18,167
+Total assets                                  $     65,728  $     41,292
+
+LIABILITIES AND SHAREHOLDERS EQUITY
+Current liabilities:
+  Accounts payable                           $       2,699  $       1,141
+  Accrued and other current liabilities              6,682         4,120
+  Short-term debt                                      1,250          1,250
+Total current liabilities                           10,631         6,511
+
+Non-current liabilities:
+  Long-term debt                                     8,460         9,703
+  Deferred income tax liability                        749           896
+  Other long-term liabilities                        2,460         1,913
+Total non-current liabilities                       11,669        12,512
+Total liabilities                                   22,300        19,023
+
+Shareholders equity:
+  Common stock                                       2,456         2,280
+  Accumulated other comprehensive income/(loss)         (43)         (43)
+  Retained earnings                                 41,015        20,032
+Total shareholders equity                           43,428        22,269
+Total liabilities and shareholders equity     $     65,728  $     41,292
+
+PART III
+
+Item 10. Directors, Executive Officers and Corporate Governance
+
+The information required by this Item is incorporated by reference from the definitive proxy statement for our 2024 annual meeting of stockholders.
+
+Item 11. Executive Compensation
+
+The information required by this Item is incorporated by reference from the definitive proxy statement for our 2024 annual meeting of stockholders.
+
+Item 12. Security Ownership
+
+The information required by this Item is incorporated by reference from the definitive proxy statement for our 2024 annual meeting of stockholders.
+
+PART IV
+
+Item 15. Exhibits and Financial Data Schedules
+
+The following exhibits are incorporated by reference or filed as part of this Annual Report on Form 10-K: Exhibit 31.1 Certification of Principal Executive Officer; Exhibit 31.2 Certification of Principal Financial Officer; Exhibit 32.1 Section 906 Certifications.
+
+SIGNATURES
+
+Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.
+
+NVIDIA CORPORATION
+
+By: /s/ Jensen Huang
+Name:  Jensen Huang
+Title: President and Chief Executive Officer
+Dated: February 21, 2024
+
+By: /s/ Colette Kress
+Name:  Colette Kress
+Title: Executive Vice President and Chief Financial Officer
+Dated: February 21, 2024
+
+--- END OF SYNTHETIC TEST FIXTURE ---
+NOTE: This document is a synthetic fixture for automated testing only.
+It is not a real SEC filing and should not be used for investment or legal purposes.
+All financial figures are illustrative approximations based on publicly available data.

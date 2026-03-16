@@ -1,0 +1,263 @@
+Company: Apple Inc
+Ticker: AAPL
+Filing Type: 10-Q (Quarterly Report)
+Filing Date: 2024-05-03
+Report Period: 2024-03-30
+Quarter: 2024Q1
+CIK: 0000320193
+Source: SEC EDGAR
+URL: https://www.sec.gov/Archives/edgar/data/320193/test/aapl-20240330.htm
+============================================================
+aapl-20240330false2024Q10000320193xbrli:sharesiso4217:USDxbrli:sharesxbrli:purehttp://fasb.org/us-gaap/2024#MarketableSecuritiesCurrenthttp://fasb.org/us-gaap/2024#MarketableSecuritiesNoncurrenthttp://fasb.org/us-gaap/2024#LongTermDebtCurrenthttp://fasb.org/us-gaap/2024#LongTermDebtNoncurrent0000320193us-gaap:CommonStockMember2024-01-012024-03-290000320193aapl:IPhoneMember2024-01-012024-03-2900003201932024-03-30UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+
+FORM 10-Q
+
+(Mark One)
+[X] QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+For the quarterly period ended March 30, 2024
+
+Commission File Number: 001-36743
+
+APPLE INC.
+(Exact name of Registrant as specified in its charter)
+
+California                                                94-2404110
+(State or other jurisdiction of incorporation or organization)    (I.R.S. Employer Identification No.)
+
+One Apple Park Way, Cupertino, California 95014
+(Address of principal executive offices, including zip code)
+
+(408) 996-1010
+(Registrant's telephone number, including area code)
+
+Securities registered pursuant to Section 12(b) of the Act:
+Common Stock, $0.00001 par value per share -- AAPL -- The Nasdaq Stock Market LLC
+
+PART I - FINANCIAL INFORMATION
+
+Item 1. Financial Statements
+
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (UNAUDITED)
+(In millions, except per share amounts)
+
+                                          Three Months Ended          Six Months Ended
+                                      Mar 30, 2024  Apr 1, 2023  Mar 30, 2024  Apr 1, 2023
+Net sales:
+  Products                           $   60,574   $   60,983   $  123,143   $  126,050
+  Services                               23,867       20,907       46,539       41,592
+Total net sales                          90,753       94,836      169,682      170,780
+
+Cost of sales:
+  Products                               36,773       39,044       75,279       80,376
+  Services                                6,188        5,733       12,239       11,418
+Total cost of sales                      45,087       47,177       90,624       94,870
+
+Gross margin                             45,666       47,659       79,058       75,910
+
+Operating expenses:
+  Research and development                7,903        7,457       15,607       14,739
+  Selling, general and administrative     6,515        6,201       12,977       12,366
+Total operating expenses                 14,418       13,658       28,584       27,105
+
+Operating income                         31,248       33,001       50,474       48,805
+Other income/(expense), net                 (5)           (63)         (65)         (188)
+Income before provision for income taxes 31,243       33,938       50,409       49,993
+Provision for income taxes                4,847        5,145        7,874        7,720
+Net income                           $   26,396   $   28,793   $   42,535   $   42,273
+
+Earnings per share:
+  Basic                              $     1.65   $     1.53   $     2.66   $     2.73
+  Diluted                            $     1.65   $     1.52   $     2.64   $     2.71
+
+CONDENSED CONSOLIDATED BALANCE SHEETS (UNAUDITED)
+(In millions)
+
+                                             Mar 30, 2024   Sep 30, 2023
+ASSETS
+Current assets:
+  Cash and cash equivalents               $      32,695  $      29,965
+  Marketable securities                          35,459         31,590
+  Accounts receivable, net                       23,267         29,508
+  Inventories                                     6,232          6,331
+  Other current assets                           14,713         14,695
+Total current assets                            112,366        112,089
+
+Non-current assets:
+  Marketable securities                          97,304         99,584
+  Property, plant and equipment, net             44,105         43,715
+  Other non-current assets                       72,042         64,758
+Total non-current assets                        213,451        208,057
+Total assets                               $    325,817  $     352,583
+
+LIABILITIES AND SHAREHOLDERS EQUITY
+Current liabilities:
+  Accounts payable                        $      47,574  $      62,611
+  Deferred revenue                                8,354          8,061
+  Term debt                                       9,822          9,822
+  Other current liabilities                      51,540         58,829
+Total current liabilities                       117,290        139,323
+
+Non-current liabilities:
+  Term debt                                      91,306         95,281
+  Other non-current liabilities                  47,095         49,848
+Total non-current liabilities                   138,401        145,129
+Total liabilities                               255,691        284,452
+
+Shareholders equity:
+  Common stock                                   79,383         73,812
+  Retained earnings/(deficit)                   (5,732)       (214,096)
+  Accumulated other comprehensive income/(loss)  (3,525)       (11,452)
+Total shareholders equity                        70,126         48,264
+Total liabilities and shareholders equity  $    325,817  $     352,583
+
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (UNAUDITED)
+(In millions)
+
+                                                        Six Months Ended
+                                                    Mar 30, 2024   Apr 1, 2023
+Cash and cash equivalents, beginning of period   $      29,965  $      23,646
+Operating activities:
+  Net income                                             42,535         42,273
+  Depreciation and amortization                           5,975          5,791
+  Share-based compensation expense                        5,416          5,282
+  Changes in operating assets and liabilities:
+    Accounts receivable, net                              6,255          5,740
+    Inventories                                             100            856
+    Accounts payable                                    (15,037)       (14,511)
+    Other                                                (5,400)        (5,810)
+Net cash generated by operating activities               39,844         39,621
+
+Investing activities:
+  Purchases of marketable securities                    (20,308)       (12,424)
+  Maturities of marketable securities                    17,909         16,801
+  Capital expenditures                                   (4,849)        (5,097)
+  Other                                                    (155)          (246)
+Net cash used in investing activities                    (7,403)          (966)
+
+Financing activities:
+  Proceeds from issuance of term debt                       0          5,228
+  Repayments of term debt                                (5,250)        (2,000)
+  Dividends paid                                         (7,577)        (7,376)
+  Common stock repurchased                              (49,725)       (17,478)
+  Other                                                      841          1,043
+Net cash used in financing activities                   (61,711)       (20,583)
+
+Cash and cash equivalents, end of period         $      32,695  $      42,118
+
+Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations
+
+Overview
+
+The Company's fiscal second quarter 2024 ended March 30, 2024. Total net sales were $90.8 billion, a decrease of approximately 4% from the year-ago quarter of $94.8 billion. The decrease in total net sales was primarily driven by lower iPhone and Mac revenue. Services net sales grew to $23.9 billion, a 14% increase year over year.
+
+Net Sales
+
+iPhone net sales were $45.9 billion in the second quarter of fiscal 2024, compared with $51.3 billion in the second quarter of fiscal 2023. Mac net sales were $7.5 billion, compared with $7.2 billion. iPad net sales were $5.6 billion, compared with $6.7 billion. Wearables, Home and Accessories net sales were $8.0 billion, compared with $8.8 billion. Services net sales were $23.9 billion, compared with $20.9 billion.
+
+Gross Margin
+
+Gross margin was $45.7 billion, or 50.3% of net sales, compared with $47.7 billion, or 50.2%, in the year-ago quarter. Products gross margin percentage increased primarily due to the favorable impact of commodity costs, partially offset by the loss of operating leverage. Services gross margin percentage was approximately 74%.
+
+Operating Expenses
+
+Research and development expense was $7.9 billion during the second quarter of fiscal 2024, compared with $7.5 billion in the year-ago quarter. Selling, general and administrative expense was $6.5 billion.
+
+Liquidity
+
+The Company generated $29.9 billion of cash from operations during the second quarter of fiscal 2024. As of March 30, 2024, the Company held $32.7 billion in cash and cash equivalents and $35.5 billion in current marketable securities.
+
+Capital Return
+
+During the first six months of fiscal 2024, the Company repurchased approximately $49.7 billion of its common stock through open market purchases and paid dividends and dividend equivalents of approximately $7.6 billion.
+
+Item 3. Quantitative and Qualitative Disclosures About Market Risk
+
+The Company is exposed to market risk related to changes in interest rates, foreign currency exchange rates, and equity market prices. The Company uses derivative financial instruments to mitigate certain risks. The Company's exposure to market risk has not materially changed during the first six months of fiscal 2024.
+
+Item 4. Controls and Procedures
+
+The Chief Executive Officer and Chief Financial Officer have concluded, based on their evaluation, that the Company's disclosure controls and procedures are effective as of March 30, 2024.
+
+PART II - OTHER INFORMATION
+
+Item 1. Legal Proceedings
+
+The Company is subject to various legal proceedings and claims that have arisen in the ordinary course of business. The Company believes that it has meritorious defenses and intends to defend these proceedings vigorously.
+
+Item 1A. Risk Factors
+
+Except as set forth below, there have been no material changes from the risk factors described in the Company's Annual Report on Form 10-K for the fiscal year ended September 30, 2023. For more information regarding factors that could affect the Company's results of operations, financial condition, and liquidity, see the risk factors discussed in the Company's Annual Report on Form 10-K.
+
+Item 2. Unregistered Sales of Equity Securities and Use of Proceeds
+
+The following table provides information with respect to shares of common stock repurchased by the Company during the three months ended March 30, 2024:
+
+January 2024: 61,059,714 shares at average price $185.72
+February 2024: 67,324,589 shares at average price $183.40
+March 2024: 51,948,301 shares at average price $171.80
+
+Item 5. Other Information
+
+None of the Company's directors or executive officers adopted or terminated a Rule 10b5-1 trading arrangement or a non-Rule 10b5-1 trading arrangement during the three months ended March 30, 2024.
+
+Item 6. Exhibits
+
+Exhibit 31.1  Certification of Chief Executive Officer pursuant to Rule 13a-14(a).
+Exhibit 31.2  Certification of Chief Financial Officer pursuant to Rule 13a-14(a).
+Exhibit 32.1  Certifications of Chief Executive Officer and Chief Financial Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.
+
+Notes to Condensed Consolidated Financial Statements (Unaudited)
+
+Note 1 - Summary of Significant Accounting Policies
+
+Basis of Presentation and Preparation
+
+The condensed consolidated financial statements include the accounts of Apple Inc. and its wholly owned subsidiaries. The preparation of these condensed consolidated financial statements in conformity with U.S. generally accepted accounting principles requires management to make estimates and assumptions that affect the amounts reported in the financial statements and accompanying notes. Actual results could differ materially from those estimates.
+
+The Company's fiscal year is the 52 or 53-week period that ends on the last Saturday of September. The Company's fiscal quarters each include 13 weeks, with an extra week included in the first fiscal quarter every five or six years. The second quarter of fiscal 2024 and fiscal 2023 each spanned 13 weeks.
+
+Revenue Recognition
+
+The Company recognizes revenue at the amount it expects to be entitled in exchange for transferring products and providing services. Revenue is recognized over time for AppleCare service arrangements, cloud services, and certain licensing arrangements. Revenue for all other products and services is recognized when the customer obtains control.
+
+Note 2 - Revenue
+
+The following table disaggregates the Company's revenue by significant products and services:
+
+Products:
+  iPhone                  $  45,963   $  51,334
+  Mac                         7,451       7,168
+  iPad                        5,558       6,670
+  Wearables, Home, Other      7,914       8,757
+Services                      23,867      20,907
+Total                     $  90,753   $  94,836
+
+Note 3 - Earnings Per Share
+
+The following table shows the computation of basic and diluted earnings per share:
+
+                              Q2 FY2024   Q2 FY2023
+Net income                  $  26,396   $  28,793
+Weighted average shares:
+  Basic                        15,996      16,030
+  Diluted (including RSUs)     16,013      16,172
+Basic EPS                   $    1.65   $    1.53
+Diluted EPS                 $    1.65   $    1.52
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.
+
+APPLE INC.
+
+By: /s/ Kevan Parekh
+Name:  Kevan Parekh
+Title: Senior Vice President and Chief Financial Officer
+Dated: May 3, 2024
+
+--- END OF SYNTHETIC TEST FIXTURE ---
+NOTE: This document is a synthetic fixture for automated testing only.
+It is not a real SEC filing and should not be used for investment or legal purposes.
+All financial figures are illustrative approximations based on publicly available data.

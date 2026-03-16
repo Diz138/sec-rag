@@ -1,0 +1,686 @@
+[
+  [
+    "international business machines corp",
+    "IBM"
+  ],
+  [
+    "international business machines",
+    "IBM"
+  ],
+  [
+    "costco wholesale corporation",
+    "COST"
+  ],
+  [
+    "thermo fisher scientific inc",
+    "TMO"
+  ],
+  [
+    "bank of america corporation",
+    "BAC"
+  ],
+  [
+    "lockheed martin corporation",
+    "LMT"
+  ],
+  [
+    "advanced micro devices inc",
+    "AMD"
+  ],
+  [
+    "verizon communications inc",
+    "VZ"
+  ],
+  [
+    "united parcel service inc",
+    "UPS"
+  ],
+  [
+    "american express company",
+    "AXP"
+  ],
+  [
+    "general electric company",
+    "GE"
+  ],
+  [
+    "procter & gamble company",
+    "PG"
+  ],
+  [
+    "the walt disney company",
+    "DIS"
+  ],
+  [
+    "goldman sachs group inc",
+    "GS"
+  ],
+  [
+    "exxon mobil corporation",
+    "XOM"
+  ],
+  [
+    "advanced micro devices",
+    "AMD"
+  ],
+  [
+    "berkshire hathaway inc",
+    "BRK"
+  ],
+  [
+    "unitedhealth group inc",
+    "UNH"
+  ],
+  [
+    "the coca-cola company",
+    "KO"
+  ],
+  [
+    "eli lilly and company",
+    "LLY"
+  ],
+  [
+    "mcdonalds corporation",
+    "MCD"
+  ],
+  [
+    "microsoft corporation",
+    "MSFT"
+  ],
+  [
+    "starbucks corporation",
+    "SBUX"
+  ],
+  [
+    "chevron corporation",
+    "CVX"
+  ],
+  [
+    "jpmorgan chase & co",
+    "JPM"
+  ],
+  [
+    "the boeing company",
+    "BA"
+  ],
+  [
+    "berkshire hathaway",
+    "BRK"
+  ],
+  [
+    "the home depot inc",
+    "HD"
+  ],
+  [
+    "meta platforms inc",
+    "META"
+  ],
+  [
+    "nvidia corporation",
+    "NVDA"
+  ],
+  [
+    "oracle corporation",
+    "ORCL"
+  ],
+  [
+    "target corporation",
+    "TGT"
+  ],
+  [
+    "cisco systems inc",
+    "CSCO"
+  ],
+  [
+    "intel corporation",
+    "INTC"
+  ],
+  [
+    "johnson & johnson",
+    "JNJ"
+  ],
+  [
+    "american express",
+    "AXP"
+  ],
+  [
+    "costco wholesale",
+    "COST"
+  ],
+  [
+    "general electric",
+    "GE"
+  ],
+  [
+    "procter & gamble",
+    "PG"
+  ],
+  [
+    "bank of america",
+    "BAC"
+  ],
+  [
+    "caterpillar inc",
+    "CAT"
+  ],
+  [
+    "deere & company",
+    "DE"
+  ],
+  [
+    "the walt disney",
+    "DIS"
+  ],
+  [
+    "lockheed martin",
+    "LMT"
+  ],
+  [
+    "rtx corporation",
+    "RTX"
+  ],
+  [
+    "amazon.com inc",
+    "AMZN"
+  ],
+  [
+    "salesforce inc",
+    "CRM"
+  ],
+  [
+    "the home depot",
+    "HD"
+  ],
+  [
+    "jpmorgan chase",
+    "JPM"
+  ],
+  [
+    "mastercard inc",
+    "MA"
+  ],
+  [
+    "merck & co inc",
+    "MRK"
+  ],
+  [
+    "blackrock inc",
+    "BLK"
+  ],
+  [
+    "cisco systems",
+    "CSCO"
+  ],
+  [
+    "goldman sachs",
+    "GS"
+  ],
+  [
+    "international",
+    "IBM"
+  ],
+  [
+    "the coca-cola",
+    "KO"
+  ],
+  [
+    "thermo fisher",
+    "TMO"
+  ],
+  [
+    "united parcel",
+    "UPS"
+  ],
+  [
+    "alphabet inc",
+    "GOOG"
+  ],
+  [
+    "unitedhealth",
+    "UNH"
+  ],
+  [
+    "caterpillar",
+    "CAT"
+  ],
+  [
+    "netflix inc",
+    "NFLX"
+  ],
+  [
+    "pepsico inc",
+    "PEP"
+  ],
+  [
+    "walmart inc",
+    "WMT"
+  ],
+  [
+    "exxon mobil",
+    "XOM"
+  ],
+  [
+    "abbvie inc",
+    "ABBV"
+  ],
+  [
+    "the boeing",
+    "BA"
+  ],
+  [
+    "salesforce",
+    "CRM"
+  ],
+  [
+    "mastercard",
+    "MA"
+  ],
+  [
+    "pfizer inc",
+    "PFE"
+  ],
+  [
+    "apple inc",
+    "AAPL"
+  ],
+  [
+    "adobe inc",
+    "ADBE"
+  ],
+  [
+    "blackrock",
+    "BLK"
+  ],
+  [
+    "berkshire",
+    "BRK"
+  ],
+  [
+    "eli lilly",
+    "LLY"
+  ],
+  [
+    "mcdonalds",
+    "MCD"
+  ],
+  [
+    "microsoft",
+    "MSFT"
+  ],
+  [
+    "starbucks",
+    "SBUX"
+  ],
+  [
+    "tesla inc",
+    "TSLA"
+  ],
+  [
+    "facebook",
+    "META"
+  ],
+  [
+    "advanced",
+    "AMD"
+  ],
+  [
+    "american",
+    "AXP"
+  ],
+  [
+    "alphabet",
+    "GOOG"
+  ],
+  [
+    "jpmorgan",
+    "JPM"
+  ],
+  [
+    "lockheed",
+    "LMT"
+  ],
+  [
+    "nike inc",
+    "NKE"
+  ],
+  [
+    "at&t inc",
+    "T"
+  ],
+  [
+    "visa inc",
+    "V"
+  ],
+  [
+    "chevron",
+    "CVX"
+  ],
+  [
+    "deere &",
+    "DE"
+  ],
+  [
+    "general",
+    "GE"
+  ],
+  [
+    "goldman",
+    "GS"
+  ],
+  [
+    "johnson",
+    "JNJ"
+  ],
+  [
+    "netflix",
+    "NFLX"
+  ],
+  [
+    "pepsico",
+    "PEP"
+  ],
+  [
+    "procter",
+    "PG"
+  ],
+  [
+    "verizon",
+    "VZ"
+  ],
+  [
+    "walmart",
+    "WMT"
+  ],
+  [
+    "google",
+    "GOOG"
+  ],
+  [
+    "abbvie",
+    "ABBV"
+  ],
+  [
+    "amazon",
+    "AMZN"
+  ],
+  [
+    "costco",
+    "COST"
+  ],
+  [
+    "nvidia",
+    "NVDA"
+  ],
+  [
+    "oracle",
+    "ORCL"
+  ],
+  [
+    "pfizer",
+    "PFE"
+  ],
+  [
+    "target",
+    "TGT"
+  ],
+  [
+    "thermo",
+    "TMO"
+  ],
+  [
+    "united",
+    "UPS"
+  ],
+  [
+    "apple",
+    "AAPL"
+  ],
+  [
+    "adobe",
+    "ADBE"
+  ],
+  [
+    "cisco",
+    "CSCO"
+  ],
+  [
+    "deere",
+    "DE"
+  ],
+  [
+    "intel",
+    "INTC"
+  ],
+  [
+    "merck",
+    "MRK"
+  ],
+  [
+    "tesla",
+    "TSLA"
+  ],
+  [
+    "exxon",
+    "XOM"
+  ],
+  [
+    "aapl",
+    "AAPL"
+  ],
+  [
+    "abbv",
+    "ABBV"
+  ],
+  [
+    "adbe",
+    "ADBE"
+  ],
+  [
+    "amzn",
+    "AMZN"
+  ],
+  [
+    "cost",
+    "COST"
+  ],
+  [
+    "csco",
+    "CSCO"
+  ],
+  [
+    "goog",
+    "GOOG"
+  ],
+  [
+    "intc",
+    "INTC"
+  ],
+  [
+    "meta",
+    "META"
+  ],
+  [
+    "msft",
+    "MSFT"
+  ],
+  [
+    "nflx",
+    "NFLX"
+  ],
+  [
+    "nike",
+    "NKE"
+  ],
+  [
+    "nvda",
+    "NVDA"
+  ],
+  [
+    "orcl",
+    "ORCL"
+  ],
+  [
+    "sbux",
+    "SBUX"
+  ],
+  [
+    "at&t",
+    "T"
+  ],
+  [
+    "tsla",
+    "TSLA"
+  ],
+  [
+    "visa",
+    "V"
+  ],
+  [
+    "amd",
+    "AMD"
+  ],
+  [
+    "axp",
+    "AXP"
+  ],
+  [
+    "bac",
+    "BAC"
+  ],
+  [
+    "blk",
+    "BLK"
+  ],
+  [
+    "brk",
+    "BRK"
+  ],
+  [
+    "cat",
+    "CAT"
+  ],
+  [
+    "crm",
+    "CRM"
+  ],
+  [
+    "cvx",
+    "CVX"
+  ],
+  [
+    "dis",
+    "DIS"
+  ],
+  [
+    "ibm",
+    "IBM"
+  ],
+  [
+    "jnj",
+    "JNJ"
+  ],
+  [
+    "jpm",
+    "JPM"
+  ],
+  [
+    "lly",
+    "LLY"
+  ],
+  [
+    "lmt",
+    "LMT"
+  ],
+  [
+    "mcd",
+    "MCD"
+  ],
+  [
+    "mrk",
+    "MRK"
+  ],
+  [
+    "nke",
+    "NKE"
+  ],
+  [
+    "pep",
+    "PEP"
+  ],
+  [
+    "pfe",
+    "PFE"
+  ],
+  [
+    "rtx",
+    "RTX"
+  ],
+  [
+    "tgt",
+    "TGT"
+  ],
+  [
+    "tmo",
+    "TMO"
+  ],
+  [
+    "unh",
+    "UNH"
+  ],
+  [
+    "ups",
+    "UPS"
+  ],
+  [
+    "wmt",
+    "WMT"
+  ],
+  [
+    "xom",
+    "XOM"
+  ],
+  [
+    "ba",
+    "BA"
+  ],
+  [
+    "de",
+    "DE"
+  ],
+  [
+    "ge",
+    "GE"
+  ],
+  [
+    "gs",
+    "GS"
+  ],
+  [
+    "hd",
+    "HD"
+  ],
+  [
+    "ko",
+    "KO"
+  ],
+  [
+    "ma",
+    "MA"
+  ],
+  [
+    "pg",
+    "PG"
+  ],
+  [
+    "vz",
+    "VZ"
+  ],
+  [
+    "t",
+    "T"
+  ],
+  [
+    "v",
+    "V"
+  ]
+]

@@ -1,0 +1,233 @@
+Company: Apple Inc
+Ticker: AAPL
+Filing Type: 10-K (Annual Report)
+Filing Date: 2024-11-01
+Report Period: 2024-09-28
+Quarter: 2024Q3
+CIK: 0000320193
+Source: SEC EDGAR
+URL: https://www.sec.gov/Archives/edgar/data/320193/test/aapl-20240928.htm
+============================================================
+aapl-20240928false2024FY0000320193xbrli:sharesiso4217:USDxbrli:sharesxbrli:purehttp://fasb.org/us-gaap/2024#MarketableSecuritiesCurrenthttp://fasb.org/us-gaap/2024#MarketableSecuritiesNoncurrenthttp://fasb.org/us-gaap/2024#LongTermDebtCurrenthttp://fasb.org/us-gaap/2024#LongTermDebtNoncurrent0000320193us-gaap:CommonStockMember2023-10-012024-09-280000320193aapl:IPhoneMember2023-10-012024-09-2800003201932024-09-28UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+
+FORM 10-K
+
+(Mark One)
+[X] ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+For the fiscal year ended September 28, 2024
+
+Commission File Number: 001-36743
+
+APPLE INC.
+(Exact name of Registrant as specified in its charter)
+
+California                                                94-2404110
+(State or other jurisdiction of incorporation or organization)    (I.R.S. Employer Identification No.)
+
+One Apple Park Way, Cupertino, California 95014
+(Address of principal executive offices, including zip code)
+
+(408) 996-1010
+(Registrant's telephone number, including area code)
+
+Securities registered pursuant to Section 12(b) of the Act:
+Common Stock, $0.00001 par value per share -- AAPL -- The Nasdaq Stock Market LLC
+
+Indicate by check mark whether the Registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes [X]  No [ ]
+
+PART I
+
+Item 1. Business
+
+Overview
+
+Apple Inc. designs, manufactures and sells smartphones, personal computers, tablets, wearables and accessories, and sells a variety of related services. The Company's products and services include iPhone, Mac, iPad, Apple Watch, AirPods, Apple TV, HomePod, and various services including the App Store, Apple Music, Apple TV+, iCloud, Apple Pay, and AppleCare. The Company was incorporated in California in January 1977. The Company's fiscal year is the 52 or 53-week period that ends on the last Saturday of September.
+
+Products
+
+iPhone is the Company's line of smartphones based on its iOS operating system. iPhone includes various hardware and software features, including Face ID, dual- and triple-camera systems, the A-series chips designed by Apple, and the Siri intelligent assistant. iPhone works seamlessly with the App Store, which allows customers to discover and download apps and digital content.
+
+Mac is the Company's line of personal computers based on its macOS operating system. Mac includes MacBook Air, MacBook Pro, iMac, Mac mini, Mac Pro, and Mac Studio. The Company's Mac lineup is powered by Apple silicon, including the M-series chips. Mac works with the App Store and thousands of third-party applications.
+
+iPad is the Company's line of multi-purpose tablets based on its iPadOS operating system. iPad includes iPad Pro, iPad Air, iPad mini, and iPad. iPad works with the App Store and is compatible with Apple Pencil and the Magic Keyboard.
+
+Wearables, Home and Accessories includes Apple Watch, AirPods, HomePod, Apple TV, Beats products, and Apple-branded and third-party accessories.
+
+Services
+
+The Company offers a variety of services including the App Store, Apple Music, Apple TV+, iCloud, Apple Pay, Apple Fitness+, Apple News+, Apple Arcade, and AppleCare. Services revenue has grown to represent a significant portion of the Company's total net sales.
+
+Item 1A. Risk Factors
+
+The Company's business, reputation, results of operations, financial condition and stock price can be affected by a number of factors, whether currently known or unknown, including those described below. When any one or more of these risks materialize, the Company's business, reputation, results of operations, financial condition and stock price can be materially and adversely affected.
+
+Macroeconomic and Industry Risks
+
+Global and regional economic conditions, including but not limited to recessions, inflation, currency fluctuations, trade policy changes, and pandemics, have in the past and may in the future materially adversely affect demand for the Company's products and services. Changes in tariff regimes and export controls, particularly affecting trade between the United States and China, could increase the Company's costs and reduce revenue.
+
+The technology industry is characterized by rapid technological change. If the Company fails to develop and introduce new products and services with competitive features, its business could be adversely affected.
+
+Competition
+
+The markets for the Company's products and services are highly competitive. The Company competes with manufacturers of smartphones, personal computers, and tablets, as well as with providers of digital content and streaming services. Many of the Company's competitors are large companies with substantial resources dedicated to product development and marketing.
+
+Supply Chain Risks
+
+The Company relies on third-party manufacturers, primarily located in Asia, for the production of its products. Disruptions to manufacturing operations, whether due to natural disasters, geopolitical tensions, labor disputes, or other factors, could adversely affect the Company's supply of products.
+
+Legal and Regulatory Risks
+
+The Company is subject to laws and regulations worldwide relating to intellectual property, competition, privacy, data security, and environmental matters. Changes in laws and regulations or adverse regulatory actions could require the Company to modify its business practices and materially affect its financial results.
+
+Human Capital
+
+The Company had approximately 150,000 full-time equivalent employees as of September 28, 2024. The Company's human capital programs include competitive compensation, equity awards, healthcare benefits, and extensive learning and development resources.
+
+Item 2. Properties
+
+The Company's headquarters are located in Apple Park, Cupertino, California. As of September 28, 2024, the Company owned or leased approximately 31 million square feet of building space worldwide, including retail stores in 26 countries and territories.
+
+Item 3. Legal Proceedings
+
+The Company is subject to various legal proceedings and claims that have arisen in the ordinary course of business and have not been finally adjudicated. The Company believes it has meritorious defenses and intends to defend vigorously.
+
+PART II
+
+Item 5. Market for Registrant's Common Equity
+
+The Company's common stock is listed on the Nasdaq Stock Market under the symbol AAPL. As of October 18, 2024, there were approximately 15,119 shareholders of record.
+
+Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations
+
+Overview
+
+The Company posted strong results during fiscal 2024. Total net sales were $391.0 billion, an increase of approximately 2% from fiscal 2023. Services net sales set an all-time record at $96.2 billion. Net income was $93.7 billion and diluted earnings per share were $6.08.
+
+Net Sales
+
+iPhone net sales were $201.0 billion in fiscal 2024, compared with $200.6 billion in fiscal 2023. Mac net sales were $29.8 billion, compared with $29.4 billion. iPad net sales were $26.7 billion, compared with $28.3 billion. Wearables, Home and Accessories net sales were $37.0 billion. Services net sales were $96.2 billion, an 13% increase over fiscal 2023.
+
+Gross Margin
+
+Gross margin was $180.7 billion, or 46.2% of net sales, compared with $169.1 billion, or 44.1% in fiscal 2023. The increase in gross margin percentage primarily reflected a higher mix of Services revenue relative to total net sales.
+
+Operating Expenses
+
+Research and development expense was $31.4 billion in fiscal 2024, compared with $29.9 billion in fiscal 2023. The increase reflects continued investment in artificial intelligence, machine learning, and next-generation chip development. Selling, general and administrative expense was $26.1 billion.
+
+Liquidity and Capital Resources
+
+The Company had $29.9 billion in cash and cash equivalents and $95.1 billion in current marketable securities as of September 28, 2024. Operating cash flow was $118.3 billion. The Company repurchased $94.9 billion of its common stock and paid dividends of $15.2 billion during fiscal 2024.
+
+Item 8. Financial Statements
+
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(In millions, except per share amounts)
+
+                                    2024         2023         2022
+Net sales:
+  Products                      $  294,866   $  298,085   $  316,199
+  Services                          96,169       85,200       78,129
+Total net sales                    391,035      383,285      394,328
+Cost of sales:
+  Products                         181,286      189,282      201,471
+  Services                          24,855       24,211       21,865
+Total cost of sales                206,141      213,493      223,336
+Gross margin                       184,894      169,792      170,992
+Operating expenses:
+  Research and development          31,370       29,915       26,251
+  Selling, general and admin        26,097       24,932       25,094
+Total operating expenses            57,467       54,847       51,345
+Operating income                   127,427      114,945      119,647
+Other income, net                      269          (565)        (334)
+Income before taxes                127,696      114,380      119,313
+Provision for income taxes          29,749       29,749       19,300
+Net income                      $   97,947   $   96,995   $   99,803
+
+Earnings per share:
+  Basic                         $     6.11   $     6.16   $     6.15
+  Diluted                       $     6.08   $     6.13   $     6.11
+
+CONSOLIDATED BALANCE SHEETS
+(In millions)
+
+                                               Sep 28, 2024   Sep 30, 2023
+ASSETS
+Current assets:
+  Cash and cash equivalents                  $      29,943  $      29,965
+  Marketable securities                             95,088         31,590
+  Accounts receivable, net                          33,410         29,508
+  Inventories                                        7,286          6,331
+  Other current assets                              14,695         14,695
+Total current assets                               180,422        112,089
+
+Non-current assets:
+  Marketable securities                             94,601         99,584
+  Property, plant and equipment, net                44,502         43,715
+  Other non-current assets                          74,834         64,758
+Total non-current assets                           213,937        208,057
+Total assets                                  $    364,980  $     352,583
+
+LIABILITIES AND SHAREHOLDERS EQUITY
+Current liabilities:
+  Accounts payable                           $      68,960  $      62,611
+  Deferred revenue                                   8,818          8,061
+  Term debt                                         10,912          9,822
+  Other current liabilities                         50,071         58,829
+Total current liabilities                          138,761        139,323
+
+Non-current liabilities:
+  Term debt                                         85,750         95,281
+  Other non-current liabilities                     45,888         49,848
+Total non-current liabilities                      131,638        145,129
+Total liabilities                                  270,399        284,452
+
+Shareholders equity:
+  Common stock                                      83,276         73,812
+  Retained earnings/(deficit)                       (214)        (214,096)
+  Accumulated other comprehensive income/(loss)      1,519        (11,452)
+Total shareholders equity                           84,581         62,131
+Total liabilities and shareholders equity     $    364,980  $     352,583
+
+PART III
+
+Item 10. Directors, Executive Officers and Corporate Governance
+
+The information required by Item 10 is incorporated by reference from the Company's definitive proxy statement to be filed with the Securities and Exchange Commission within 120 days after September 28, 2024.
+
+Item 11. Executive Compensation
+
+The information required by Item 11 is incorporated by reference from the Company's definitive proxy statement.
+
+Item 12. Security Ownership
+
+The information required by Item 12 is incorporated by reference from the Company's definitive proxy statement.
+
+PART IV
+
+Item 15. Exhibits and Financial Data Schedules
+
+The following exhibits are filed as a part of this Annual Report: Exhibit 31.1 Certification of Chief Executive Officer; Exhibit 31.2 Certification of Chief Financial Officer; Exhibit 32.1 Section 906 Certifications.
+
+SIGNATURES
+
+Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.
+
+APPLE INC.
+
+By: /s/ Timothy D. Cook
+Name:  Timothy D. Cook
+Title: Chief Executive Officer
+Dated: November 1, 2024
+
+By: /s/ Kevan Parekh
+Name:  Kevan Parekh
+Title: Senior Vice President and Chief Financial Officer
+Dated: November 1, 2024
+
+--- END OF SYNTHETIC TEST FIXTURE ---
+NOTE: This document is a synthetic fixture for automated testing only.
+It is not a real SEC filing and should not be used for investment or legal purposes.
+All financial figures are illustrative approximations based on publicly available data.

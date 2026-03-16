@@ -1,0 +1,23 @@
+# Corpus and generated index
+data/corpus/
+chroma_db/
+
+# Evaluation output
+eval/results.json
+
+# Environment
+.env
+
+# Python
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+**/*.egg-info/
+dist/
+build/
+.ruff_cache/
+.pytest_cache/
+
+# macOS
+**/.DS_Store
